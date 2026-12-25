@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "spannercg": {
+      "source": {
+        "source": "github",
+        "repo": "cloudspannerecosystem/spannercg"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "spannercg@spannercg": true
+  }
+}
